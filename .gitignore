@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# TSC measurement output
+.tsc/
+
+# Python cache (if scratch notes ever land here)
+__pycache__/
+*.pyc
